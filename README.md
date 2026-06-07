@@ -8,7 +8,7 @@
 ### 💫 About Me
 
 - 👋 **Hi, I’m Nilay**
-- 🎓 I am a First Year B.Tech student at VIT Bhopal University.
+- 🎓 Btech Student at VIT bhopal University.
 - 📚 **Branch:** B.Tech in **Computer Science (Specialiastion in AI & ML)**
 - 🎯 **What I hope to learn:** I want to deepen my understanding of data architecture and database management to build robust, scalable healthcare web applications.
 
