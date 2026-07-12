@@ -1,6 +1,5 @@
 <div align="center">
   <h2>🌟 Welcome to My GitHub Profile 🌟</h2>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue&style=flat-square&label=Profile+views" alt="Profile Views" />
 </div>
 
 ---
